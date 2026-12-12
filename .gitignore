@@ -1,0 +1,14 @@
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.zso
+*.zip
+*.bps
+*.delta
+*.bin
+*.prx
+*.elf
+*.mp3
+__pycache__/
+*.pyc

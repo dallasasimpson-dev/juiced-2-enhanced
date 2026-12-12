@@ -1,0 +1,132 @@
+JUICED 2 ENHANCED v001  /  CREDITS
+
+This unofficial PSP mod includes changes to original course lighting,
+the road surface, reflections, car materials, city detail, skies, tire
+smoke and engine audio. Earlier environment edits include crops, scale
+and perspective changes, masks, color matching, lighting adjustments
+and conversion to PSP palettes. The photographic adaptations below
+retain the credits and licenses listed for their respective sources.
+The original game, art, trademarks and sounds belong to their respective
+owners. No affiliation with the developers or publisher is implied.
+
+User Radio uses minimp3 by lieff and contributors (CC0 1.0).
+https://github.com/lieff/minimp3
+https://creativecommons.org/publicdomain/zero/1.0/
+
+JUICED 2 ENHANCED | DRIFT ENVIRONMENTS v1.4
+
+Additional photography and artwork
+
+Basile Morin: Illuminated facade of a restaurant serving traditional food with fresh vegetables in Chiyoda, Tokyo.jpg
+https://commons.wikimedia.org/wiki/File:Illuminated_facade_of_a_restaurant_serving_traditional_food_with_fresh_vegetables_in_Chiyoda,_Tokyo.jpg
+CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+Torsodog at English Wikipedia: Don Quijote Roppongi Store 20060517.jpg
+https://commons.wikimedia.org/wiki/File:Don_Quijote_Roppongi_Store_20060517.jpg
+CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+SalieL: Storefront in SF.jpg
+https://commons.wikimedia.org/wiki/File:Storefront_in_SF.jpg
+CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+Dietmar Rabich: San Francisco (CA, USA), Powell Street, Fassaden -- 2022 -- 143300.jpg
+https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Powell_Street,_Fassaden_--_2022_--_143300.jpg
+CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+Colin: Big Ben Clock Face.jpg
+https://commons.wikimedia.org/wiki/File:Big_Ben_Clock_Face.jpg
+CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+Sardaka: (1)Queen Victoria Building exterior detail.jpg
+https://commons.wikimedia.org/wiki/File:(1)Queen_Victoria_Building_exterior_detail.jpg
+CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+Cristo Vlahos: Swiss chalet.jpg
+https://commons.wikimedia.org/wiki/File:Swiss_chalet.jpg
+CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+The project cropped and color-matched the photos to the course lighting, fitted them
+to native building surfaces, and converted them into PSP palettes and mipmaps.
+The photographic adaptations carry the corresponding licenses above.
+
+Original Quaife logo artwork: R. T. Quaife Engineering Ltd.
+https://www.quaife.co.uk/wp-content/themes/quaife/img/logo.png
+The mark appears on the pre-existing Quaife racing boards. The remaining board
+restorations follow the period artwork from the game.
+
+JUICED 2 ENHANCED | DRIFT COURSE VISUALS 1.3
+
+New photographic source artwork
+
+Tokyo
+Night view from Westin Tokyo (cropped).jpg, photograph by Joi Ito, original crop by Pittigrilli.
+https://commons.wikimedia.org/wiki/File:Night_view_from_Westin_Tokyo_(cropped).jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+San Francisco
+San Francisco Skyline at night.jpg, by Cgbriggs19.
+https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline_at_night.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+London
+Canary Wharf at night, from Shadwell.jpg, by Dave Pape. Released into the public domain by its author.
+https://commons.wikimedia.org/wiki/File:Canary_Wharf_at_night,_from_Shadwell.jpg
+
+Rome
+Colosseum in Rome, Italy - April 2007.jpg. Photo by DAVID ILIFF.
+https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Arch of Constantine (Rome) - South side, from Via triumphalis.jpg. Photo by Paris Orlando (NikonZ7II).
+https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Arch of Constantine, South face, Rome.jpg. Photo by Carole Raddato.
+https://commons.wikimedia.org/wiki/File:Arch_of_Constantine,_South_face,_Rome.jpg
+CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+
+Alpine courses
+Spruce trees covered in heavy snow.jpg, by Lars Falkdalen Lindahl.
+https://commons.wikimedia.org/wiki/File:Spruce_trees_covered_in_heavy_snow.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Production edits
+The source photographs were cropped, color-adjusted, resized and indexed for the PSP. Skyline rooflines were traced and matted, facade and arcade crops were registered to surface textures, and winter tree crops were fitted to the existing tree silhouettes. Each new photographic art adaptation carries the license listed with its source above. The game and its existing art are separate works.
+
+Additional surface materials
+Photo-derived asphalt, snow, concrete, wood, stone, brick and plaster materials are from Poly Haven and licensed CC0.
+https://polyhaven.com/license
+https://polyhaven.com/a/asphalt_04
+https://polyhaven.com/a/asphalt_snow
+https://polyhaven.com/a/snow_02
+https://polyhaven.com/a/concrete_wall_006
+https://polyhaven.com/a/brown_planks_03
+https://polyhaven.com/a/brick_wall_001
+https://polyhaven.com/a/plastered_wall_02
+https://polyhaven.com/a/stone_brick_wall_001
+https://polyhaven.com/a/sandstone_blocks_04
+https://polyhaven.com/a/medieval_blocks_02
+https://polyhaven.com/a/rock_face_03
+
+Sydney
+PHOTOGRAPHY AND ADAPTATIONS
+
+“Milsons Point from McMahons Point at night.jpg” by Dicklyon.
+Source https://commons.wikimedia.org/wiki/File:Milsons_Point_from_McMahons_Point_at_night.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+“Darling harbour at night 2 blend.jpg” by Adam.J.W.C.
+Source https://commons.wikimedia.org/wiki/File:Darling_harbour_at_night_2_blend.jpg
+CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/
+
+“Sydney Harbour Bridge night.jpg” by DAVID ILIFF.
+Source https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_night.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+The Phantom 1.2 adaptations use crops of the three photographs. The photographic skies and water were removed, exposures and colors were matched, the buildings were composed for the track, and each image was filtered to 512 × 128 and indexed for the PSP.
+
+skyline-80.png uses Dicklyon's waterfront panorama. Adaptation licensed under CC BY 4.0.
+skyline-81.png combines photographs by Adam.J.W.C., DAVID ILIFF and Dicklyon. Adaptation licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.
+skyline-82.png uses the central business district from DAVID ILIFF's panorama. Adaptation licensed under CC BY-SA 3.0.
+
+These credits and adaptation licenses refer to the photographic skyline artwork, including the versions embedded in the update.
